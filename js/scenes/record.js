@@ -112,7 +112,7 @@
   function start(ctx) {
     if (S.started) return;
     S.started = true;
-    BDAY.audio.start(0).then(function (ok) {
+    BDAY.audio.recordStart('assets/audio/Arerey Manasa - SenSongsMp3.Co.mp3', 0).then(function (ok) {
       if (!ctx.isCurrent()) return;
       S.result = !!ok;
       note(ctx);
@@ -185,7 +185,7 @@
     /* deep links: the record left playing, so the chrome shows the music toggle */
     prepare: function () {
       R.rig.classList.add('is-down', 'is-spinning');
-      BDAY.audio.start(0);
+      BDAY.audio.recordStart('assets/audio/Arerey Manasa - SenSongsMp3.Co.mp3', 0);
     }
   });
 })(window.BDAY = window.BDAY || {});
