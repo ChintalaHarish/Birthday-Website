@@ -5,7 +5,7 @@ window.BDAY_CONFIG = {
   name: "Mahathi",
   nickname: "Chinnu",
   lights: "MAHATHI",
-  portrait: "",
+  portrait: "photo.jpg",
 
   /* 2. Who it's from */
   from: "Harish",
@@ -22,11 +22,11 @@ window.BDAY_CONFIG = {
 
   /* 5. Photos */
   photos: [
-    { src: "assets/images/photo1.jpg", caption: "A beautiful memory" },
-    { src: "assets/images/photo2.jpg", caption: "A special moment" },
-    { src: "assets/images/photo3.jpg", caption: "Keep smiling, Chinnu" },
-    { src: "assets/images/photo4.jpg", caption: "Another lovely memory" },
-    { src: "assets/images/photo5.jpg", caption: "Stay happy always" },
+    { src: "photo1.jpg", caption: "A beautiful memory" },
+    { src: "photo2.jpg", caption: "A special moment" },
+    { src: "photo3.jpg", caption: "Keep smiling, Chinnu" },
+    { src: "photo4.jpg", caption: "Another lovely memory" },
+    { src: "photo5.jpg", caption: "Stay happy always" },
   ],
 
   /* 6. Music */
