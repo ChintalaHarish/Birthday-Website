@@ -828,6 +828,7 @@
     kHold = kMic = lastK = 0;
     if (holder) holder.reset();
     layout();
+    BDAY.audio.start(0);
     if (ctx.entry.phase === 'wish') {           // relight, and ?scene=peak: every candle lit at once
       outTok++;
       gone = false; struck = true; done = true;
