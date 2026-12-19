@@ -3,7 +3,7 @@ window.BDAY_CONFIG = {
 
   /* 1. Who it's for */
   name: "Mahathi",
-  nickname: "Chinnu",
+  nickname: "Mahathi",
   lights: "MAHATHI",
   portrait: "photo.jpg",
 
@@ -12,7 +12,7 @@ window.BDAY_CONFIG = {
   replyLink: "",
 
   /* 3. Dates and clocks */
-  birthdayDate: "2026-12-06",
+  birthdayDate: "2026-12-22",
   locale: "en-IN",
   clock: "12h",
 
@@ -24,7 +24,7 @@ window.BDAY_CONFIG = {
   photos: [
     { src: "photo1.jpg", caption: "A beautiful memory" },
     { src: "photo2.jpg", caption: "A special moment" },
-    { src: "photo3.jpg", caption: "Keep smiling, Chinnu" },
+    { src: "photo3.jpg", caption: "Keep smiling, Mahathi" },
     { src: "photo4.jpg", caption: "Another lovely memory" },
     { src: "photo5.jpg", caption: "Stay happy always" },
   ],
@@ -40,7 +40,7 @@ window.BDAY_CONFIG = {
 
   /* 7. Birthday message */
   message: `
-Hey Chinnu ❤️
+Hey Mahathiluuuu ❤️
 
 Today is not just another day.
 Today is all about someone special.
@@ -98,7 +98,7 @@ that our paths crossed.
 You deserve all the happiness
 this world has to offer.
 
-Stay blessed, Chinnu.
+Stay blessed, Mahathi.
 Take care of yourself.
 And keep shining always.
 
