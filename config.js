@@ -42,7 +42,7 @@ window.BDAY_CONFIG = {
 
   /* 7. Birthday message */
   message: `
-Hey Mahathiluuuu ❤️
+Hey Mahathi,
 
 Today is not just another day.
 Today is all about someone special.
