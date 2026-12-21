@@ -135,7 +135,7 @@ With lots of care and warm wishes.
       timerLabel: "Time left until midnight"
     },
     dark: {
-      slug: "A LITTLE WORLD MADE JUST FOR MAHATHI",
+      slug: "A LITTLE WORLD MADE JUST FOR YOU",
       leadOfficial: "It’s officially your birthday, {name}.",
       leadToday: "It’s your birthday, {name}.",
       leadDefault: "Happy birthday, {name}.",
