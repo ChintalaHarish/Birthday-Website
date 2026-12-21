@@ -28,8 +28,9 @@ window.BDAY_CONFIG = {
   { src: "assets/images/photo4.jpg", caption: "A bond full of love and mischief" },
   { src: "assets/images/photo5.jpg", caption: "Two braids, endless beauty" },
   { src: "assets/images/photo6.jpg", caption: "Beautiful inside and out" },
-  { src: "assets/images/photo7.jpg", caption: "Little moments, lovely memories" } ,
-  { src: "assets/images/photo8.jpg", caption: "Two idiots, countless memories, one priceless friendship" }
+  { src: "assets/images/photo8.jpg", caption: "Two idiots, countless memories, one priceless friendship" },
+  { src: "assets/images/photo7.jpg", caption: "Little moments, lovely memories" } 
+  
 ],
 
   /* 6. Music */
