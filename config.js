@@ -22,13 +22,13 @@ window.BDAY_CONFIG = {
 
   /* 5. Photos */
   photos: [
-  { src: "assets/images/photo1.jpg", caption: "A smile that makes everything brighter ✨" },
-  { src: "assets/images/photo2.jpg", caption: "A mother's love, her forever strength ❤️" },
-  { src: "assets/images/photo3.jpg", caption: "Daddy's little princess, always 👑" },
-  { src: "assets/images/photo4.jpg", caption: "A bond full of love and mischief 💙" },
-  { src: "assets/images/photo5.jpg", caption: "Two braids, endless beauty ❤️" },
-  { src: "assets/images/photo6.jpg", caption: "Beautiful inside and out ❤️" },
-  { src: "assets/images/photo7.jpg", caption: "Little moments, lovely memories 🌸" }
+  { src: "assets/images/photo1.jpg", caption: "A smile that makes everything brighter" },
+  { src: "assets/images/photo2.jpg", caption: "A mother's love, her forever strength" },
+  { src: "assets/images/photo3.jpg", caption: "Daddy's little princess, always" },
+  { src: "assets/images/photo4.jpg", caption: "A bond full of love and mischief" },
+  { src: "assets/images/photo5.jpg", caption: "Two braids, endless beauty" },
+  { src: "assets/images/photo6.jpg", caption: "Beautiful inside and out" },
+  { src: "assets/images/photo7.jpg", caption: "Little moments, lovely memories" }
 ],
 
   /* 6. Music */
@@ -107,9 +107,8 @@ And keep shining always.
 A very HAPPY 23rd BIRTHDAY,
 MAHATHI! ❤️🎂
 
-With lots of care and warm wishes,
+With lots of care and warm wishes.
 
-— Harish ❤️
 `,
 
   /* 8. Analytics */
@@ -136,7 +135,7 @@ With lots of care and warm wishes,
       timerLabel: "Time left until midnight"
     },
     dark: {
-      slug: "INT. A DARK ROOM — {time}",
+      slug: "A LITTLE WORLD MADE JUST FOR MAHATHI",
       leadOfficial: "It’s officially your birthday, {name}.",
       leadToday: "It’s your birthday, {name}.",
       leadDefault: "Happy birthday, {name}.",
