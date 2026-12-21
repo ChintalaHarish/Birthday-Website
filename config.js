@@ -22,12 +22,14 @@ window.BDAY_CONFIG = {
 
   /* 5. Photos */
   photos: [
-    { src: "photo1.jpg", caption: "A beautiful memory" },
-    { src: "photo2.jpg", caption: "A special moment" },
-    { src: "photo3.jpg", caption: "Keep smiling, Mahathi" },
-    { src: "photo4.jpg", caption: "Another lovely memory" },
-    { src: "photo5.jpg", caption: "Stay happy always" },
-  ],
+  { src: "assets/images/photo1.jpg", caption: "A smile that makes everything brighter ✨" },
+  { src: "assets/images/photo2.jpg", caption: "A mother's love, her forever strength ❤️" },
+  { src: "assets/images/photo3.jpg", caption: "Daddy's little princess, always 👑" },
+  { src: "assets/images/photo4.jpg", caption: "A bond full of love and mischief 💙" },
+  { src: "assets/images/photo5.jpg", caption: "Two braids, endless beauty ❤️" },
+  { src: "assets/images/photo6.jpg", caption: "Beautiful inside and out ❤️" },
+  { src: "assets/images/photo7.jpg", caption: "Little moments, lovely memories 🌸" }
+],
 
   /* 6. Music */
   music: {
